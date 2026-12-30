@@ -1,0 +1,11 @@
+input:focus {
+    outline: 2px dotted rgb(165, 165, 248);
+}
+
+button:focus-visible {
+    outline: 2px dashed rgb(157, 247, 157);
+}
+
+a:focus {
+    outline: 2px solid rgb(247, 150, 150);
+}

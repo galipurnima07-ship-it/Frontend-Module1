@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE EMPIRE | Breaking News</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e6df;
+    color: #191919;
+    font-family: Georgia, serif;
+}
+
+.newspaper {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fffdf7;
+    padding: 30px;
+    box-shadow: 0 5px 25px #999;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 12px;
+}
+
+.masthead {
+    text-align: center;
+    padding: 25px 0;
+    border-bottom: 4px double #222;
+}
+
+.masthead h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    letter-spacing: -2px;
+}
+
+.masthead p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+.breaking {
+    background: #a00000;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin: 20px 0;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.category {
+    color: #a00000;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: clamp(32px, 5vw, 49px);
+    line-height: 1.12;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.byline {
+    font-size: 13px;
+    color: #666;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #292929, #555);
+    color: white;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 25px;
+}
+
+.hero h3 {
+    font-size: 35px;
+}
+
+.hero span {
+    font-size: 75px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.article {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.article::first-letter {
+    font-size: 55px;
+    float: left;
+    line-height: 1;
+    padding-right: 8px;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 22px;
+    background: #a00000;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #650000;
+}
+
+.full-report {
+    display: none;
+    margin-top: 20px;
+    border-top: 2px solid #222;
+    padding-top: 20px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+footer {
+    border-top: 4px double #222;
+    margin-top: 35px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
+
+@media(max-width:600px) {
+    .newspaper {
+        margin: 10px;
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="newspaper">
+
+    <div class="top">
+        <span>MONDAY EDITION</span>
+        <span>EXTRAORDINARY NEWS</span>
+        <span>₹ FREE COPY</span>
+    </div>
+
+    <header class="masthead">
+        <h1>THE DAILY CHRONICLE</h1>
+        <p>TRUTH • FACTS • UNBELIEVABLE STORIES</p>
+    </header>
+
+    <div class="breaking">
+        🚨 BREAKING NEWS • HISTORIC MOMENT 🚨
+    </div>
+
+    <main>
+        <div class="category">
+            Exclusive • Front Page Lead
+        </div>
+
+        <h2>
+            Scientists Baffled as Saikiran Officially Lands a Girlfriend
+        </h2>
+
+        <p class="subtitle">
+            Friends in complete shock as local bachelor makes
+            history. Scientists demand an explanation.
+        </p>
+
+        <div class="byline">
+            By Special Correspondent • Updated Moments Ago
+        </div>
+
+        <div class="hero">
+            <div>
+                <span>💘 📰</span>
+                <h3>LOVE HAS ENTERED THE CHAT!</h3>
+                <p>Breaking the internet. Breaking hearts. Breaking traditions.</p>
+            </div>
+        </div>
+
+        <div class="article">
+            SPECIAL CORRESPONDENT — Stop the presses and cancel
+            all weekend plans, because the impossible has officially
+            happened: Saikiran is no longer single.
+
+            According to shocked eyewitnesses in the group chat,
+            signs of this historic miracle had been building for
+            weeks—starting when Saikiran mysteriously traded his
+            usual wrinkled T-shirts for actual ironed outfits,
+            began smelling like expensive perfume instead of sleep,
+            and started smiling at his phone screen like he just
+            won the lottery.
+
+            While top scientists are still investigating how he
+            actually pulled this off, friends have already declared
+            a state of emergency and passed a unanimous bill
+            demanding an immediate, full-sponsor biryani treat
+            from Saikiran before he inevitably starts saying,
+            "Sorry bro, I'm busy tonight," to every hangout.
+        </div>
+
+        <button onclick="readReport()" id="readBtn">
+            CLICK TO READ THE FULL REPORT →
+        </button>
+
+        <div class="full-report" id="fullReport">
+            <h3>THE INVESTIGATION CONTINUES...</h3>
+
+            <p>
+                Sources confirm that Saikiran's phone usage has
+                increased by approximately 300%. He has also been
+                spotted checking notifications every few seconds.
+            </p>
+
+            <p>
+                His friends have established a special investigation
+                committee to discover the identity of the mysterious
+                girl and understand the secret behind this legendary
+                achievement.
+            </p>
+
+            <p>
+                <b>FRIENDS' OFFICIAL STATEMENT:</b><br>
+                "We are happy for him, but happiness does not cancel
+                biryani dues. We demand a grand party immediately!"
+            </p>
+
+            <h3>MORE UPDATES EXPECTED SOON!</h3>
+            <p>
+                Until then, the entire friend group remains on
+                high alert. Congratulations, Saikiran!
+            </p>
+        </div>
+
+    </main>
+
+    <footer>
+        THE DAILY CHRONICLE © 2026
+        <br><br>
+        ALL RIGHTS RESERVED • SPECIAL FRIENDSHIP EDITION
+        <br>
+        This is a fictional comedy news story.
+    </footer>
+
+</div>
+
+<script>
+function readReport() {
+    const report = document.getElementById("fullReport");
+    const button = document.getElementById("readBtn");
+
+    if (report.style.display === "block") {
+        report.style.display = "none";
+        button.innerHTML = "CLICK TO READ THE FULL REPORT →";
+    } else {
+        report.style.display = "block";
+        button.innerHTML = "CLOSE FULL REPORT ↑";
+    }
+}
+</script>
+
+</body>
+</html>

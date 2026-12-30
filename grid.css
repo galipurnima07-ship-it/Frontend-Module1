@@ -1,0 +1,12 @@
+.task-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 5px;
+}
+    
+
+.task-card {
+    background-color: lightyellow;
+    border: 3px solid darkblue;
+    padding: 20px;
+}

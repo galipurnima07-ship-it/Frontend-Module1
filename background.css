@@ -1,0 +1,12 @@
+css
+.container {
+    display: flex;
+    background-color: lightblue;
+}
+
+.box {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+}
